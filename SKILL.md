@@ -67,6 +67,20 @@ Offer an ADR only when future maintainers will need to understand a
 hard-to-reverse choice, a surprising constraint, or a material trade-off. An ADR
 must state the prior state, decision, evidence, alternatives, and consequences.
 
+Record change without rewriting history:
+
+- **A term that is due to change.** Define it as built, then say it is due to
+  change and link the issue that will change it. Do not describe the future
+  behaviour as if it had shipped.
+- **An ADR that new information undermines.** Leave the original as the record
+  of what was decided and why at the time; do not edit its reasons or
+  consequences with hindsight. Add a new ADR with status Proposed that names the
+  record it challenges, sets out the new information and the options, and links
+  the issue that will decide it. Add only a one-line pointer to the original.
+  When the decision is made, mark the new record Accepted and the original
+  Superseded by it, or mark the new record Rejected, link the evidence, and
+  leave the original Accepted with its pointer to the rejected challenge.
+
 Whenever you create or update `CONTEXT.md` and the pointer is absent, include in the same batch a short pointer in the
 repository's agent instructions file (`AGENTS.md`, or `CLAUDE.md` where that is
 the canonical one) telling agents to read `CONTEXT.md` and `docs/adr/` before
