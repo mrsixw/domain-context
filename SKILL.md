@@ -12,6 +12,21 @@ a navigation aid and decision record, not a substitute for reading the source.
 definition and where it lives in the code. Implementation detail, specs, and
 scratch notes belong elsewhere.
 
+Keep the three kinds of document apart:
+
+- **`CONTEXT.md`** is the vocabulary, as built.
+- **Design docs** are living and written for humans: how a feature works now
+  and why it is shaped that way, updated whenever it changes. Mine them for
+  terms, and cite them as evidence for an ADR, but write the ADR as its own
+  short record of the decision rather than copying the doc's description of
+  how the feature works.
+- **ADRs** are short, append-only records, mainly for agents and future
+  maintainers, of why a hard-to-reverse choice was made at the time.
+
+Where the repository's own instructions describe a design doc as a historical
+record, or do not say which is which, include that in the batch as an
+inconsistency rather than leaving the two to overlap.
+
 ## Ground the context
 
 Read the existing `CONTEXT.md`, glossary, relevant ADRs, interfaces,
