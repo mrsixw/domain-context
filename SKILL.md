@@ -1,6 +1,6 @@
 ---
 name: domain-context
-description: Build and sharpen a project glossary such as CONTEXT.md and architecture decision records grounded in the as-built system, including constructing them retrospectively from design docs and project history. Use when the user asks to define or reconcile ambiguous project terminology, create or update the glossary, document an undocumented repo, or record a meaningful architectural decision as an ADR. Not for designing a module (use codebase-design) or clarifying a plan (use requirements-grilling, or grill-with-docs to do both in one session).
+description: Build and sharpen a project glossary (CONTEXT.md) and ADRs grounded in the as-built system, including from design docs and history. Use to define or reconcile project terms, create or update the glossary, document an undocumented repo, or record an architectural decision as an ADR. Not for module design (use codebase-design) or clarifying a plan (use requirements-grilling).
 ---
 
 # Domain context
