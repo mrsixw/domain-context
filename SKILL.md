@@ -12,6 +12,21 @@ a navigation aid and decision record, not a substitute for reading the source.
 definition and where it lives in the code. Implementation detail, specs, and
 scratch notes belong elsewhere.
 
+Keep the three kinds of document apart:
+
+- **`CONTEXT.md`** is the vocabulary, as built.
+- **Design docs** are living and written for humans: how a feature works now
+  and why it is shaped that way, updated whenever it changes. Mine them for
+  terms, and cite them as evidence for an ADR, but write the ADR as its own
+  short record of the decision rather than copying the doc's description of
+  how the feature works.
+- **ADRs** are short, append-only records, mainly for agents and future
+  maintainers, of why a hard-to-reverse choice was made at the time.
+
+Where the repository's own instructions describe a design doc as a historical
+record, or do not say which is which, include that in the batch as an
+inconsistency rather than leaving the two to overlap.
+
 ## Ground the context
 
 Read the existing `CONTEXT.md`, glossary, relevant ADRs, interfaces,
@@ -66,6 +81,20 @@ the changed files and report the resulting definitions.
 Offer an ADR only when future maintainers will need to understand a
 hard-to-reverse choice, a surprising constraint, or a material trade-off. An ADR
 must state the prior state, decision, evidence, alternatives, and consequences.
+
+Record change without rewriting history:
+
+- **A term that is due to change.** Define it as built, then say it is due to
+  change and link the issue that will change it. Do not describe the future
+  behaviour as if it had shipped.
+- **An ADR that new information undermines.** Leave the original as the record
+  of what was decided and why at the time; do not edit its reasons or
+  consequences with hindsight. Add a new ADR with status Proposed that names the
+  record it challenges, sets out the new information and the options, and links
+  the issue that will decide it. Add only a one-line pointer to the original.
+  When the decision is made, mark the new record Accepted and the original
+  Superseded by it, or mark the new record Rejected, link the evidence, and
+  leave the original Accepted with its pointer to the rejected challenge.
 
 Whenever you create or update `CONTEXT.md` and the pointer is absent, include in the same batch a short pointer in the
 repository's agent instructions file (`AGENTS.md`, or `CLAUDE.md` where that is
